@@ -1339,8 +1339,6 @@ void Upscaling::PostDisplay()
 
 	if (d3d12SwapChainActive)
 		globals::features::hdrDisplay.SetUIBuffer();
-
-	globals::state->UpdateSharedData(false, false);
 }
 
 void Upscaling::TimerSleepQPC(int64_t targetQPC)
